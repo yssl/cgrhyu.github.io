@@ -17,12 +17,12 @@ show_tile: false
 # Extract mp4 for background
 # <duration>: seconds. 5~6s would be proper.
 
-#ffmpeg -ss <start time HH:MM:SS.xx> -i <input.mp4> -t <duration> \
-#  -an -vf "scale=1080:-2,fps=30" \
-#  -c:v libx264 -preset veryfast -crf 25 -movflags +faststart -pix_fmt yuv420p \
-#  <output.mp4>
+# ffmpeg -ss <start time HH:MM:SS.xx> -i <input.mp4> -t <duration> -an -vf "scale=1080:-2,fps=30" -c:v libx264 -preset veryfast -crf 25 -movflags +faststart -pix_fmt yuv420p <output.mp4>
+
+# ffmpeg -i tail_manual_real.mp4 -an -vf "crop=iw:iw*9/16,hqdn3d=4:4:8:8,scale=960:-2,fps=24" -c:v libx264 -preset slow -crf 30 -movflags +faststart -pix_fmt yuv420p 2027-trickdog-bg-v4.mp4
 
 video_playlist:
+  - /assets/video/2027-trickdog-bg-v4.mp4
   - /assets/video/2026-nmp-bg.mp4
   - /assets/video/2026-learning-surfing-like-bg-v2.mp4
   - /assets/video/2025-freemusco-bg.mp4
