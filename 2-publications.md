@@ -54,10 +54,10 @@ Type:
 </div>
 
 <div class="2u 12u$(small)">
-Language:
+Scope:
 <select id="lang_select" onChange="onSelect()">
-  <option value='eng'>In English</option>
-  <option value='kor'>In Korean</option>
+  <option value='eng'>International</option>
+  <option value='kor'>Domestic (Korea)</option>
 </select>
 </div>
 
