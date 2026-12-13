@@ -21,17 +21,13 @@ banner_style: style4
 <div class="row">
 
 <div class="3u 12u$(small)">
-Conference / Journal:
-<select id="conf_select" onChange="onSelect()">
+Field:
+<select id="field_select" onChange="onSelect()">
   <option value='all'>ALL</option>
-  <option value='siggraph'>SIGGRAPH (Asia) / TOG</option>
-</select>
-</div>
-
-<div class="2u 12u$(small)">
-Year:
-<select id="year_select" onChange="onSelect()">
-  <option value='all'>ALL</option>
+  <option value='CG'>Computer Graphics</option>
+  <option value='Robotics'>Robotics</option>
+  <option value='CV'>Computer Vision</option>
+  <option value='XR'>XR &amp; HCI</option>
 </select>
 </div>
 
@@ -68,11 +64,8 @@ dynamicallyLoadScript('publications-eng.js');
 function onSelect() {
 	var items = publications_eng;
 
-	var year_select = document.getElementById("year_select");
-	var year = year_select.options[year_select.selectedIndex].value;
-
-	var conf_select = document.getElementById("conf_select");
-	var conf = conf_select.options[conf_select.selectedIndex].value;
+	var field_select = document.getElementById("field_select");
+	var field = field_select.options[field_select.selectedIndex].value;
 
 	var contents_code = '';
 	var showCount = 0;
@@ -82,22 +75,10 @@ function onSelect() {
 		var item = items[i];
 		var show = false;
 
-		if(year=='all')
+		if(field=='all')
 			show = true;
 		else
-			show = false;
-
-		if(show)
-		{
-			if(conf=='siggraph'
-				&& (item.conference_journal=='SIGGRAPH' || item.conference_journal=='SIGGRAPH Asia'
-					|| item.conference_journal=='TOG'))
-				show = true;
-			else if(conf=='all')
-				show = true;
-			else
-				show = false;
-		}
+			show = ('fields' in item) && item.fields.includes(field);
 
 		if(!('video_iframe' in item))
 			show = false;
@@ -127,12 +108,16 @@ function onSelect() {
 			contents_code += '</div></div>';
 			contents_code += '<br/></div>';
 
-			if(showCount % 2 == 1 || i == items.length-1)
+			if(showCount % 2 == 1)
 				contents_code += '</div>';
 
 			showCount += 1;
 		}
 	}
+
+	// close the last row if it has only one item
+	if(showCount % 2 == 1)
+		contents_code += '</div>';
 
 	var contents = document.getElementById("contents");
 	contents.innerHTML = contents_code;
@@ -140,12 +125,9 @@ function onSelect() {
 
 // set default value and trigger onchange event when window is loaded
 window.onload = function () {
-	var year_select = document.getElementById("year_select");
-	year_select.value = 'all';
-
-	var conf_select = document.getElementById("conf_select");
-	conf_select.value = 'all';
-	conf_select.onchange();
+	var field_select = document.getElementById("field_select");
+	field_select.value = 'all';
+	field_select.onchange();
 
 }
 

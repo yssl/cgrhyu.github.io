@@ -12,6 +12,12 @@ banner_style: style2
     padding: 1.0em 0;
     border-top: 1px solid #eeeeee;
   }
+  .pub-year {
+    padding: 2.0em 0 0.3em;
+  }
+  .pub-year h3 {
+    margin: 0;
+  }
 </style>
 
 
@@ -31,10 +37,13 @@ banner_style: style2
 <div class="row">
 
 <div class="3u 12u$(small)">
-Conference / Journal:
-<select id="conf_select" onChange="onSelect()">
+Field:
+<select id="field_select" onChange="onSelect()">
   <option value='all'>ALL</option>
-  <option value='siggraph'>SIGGRAPH (Asia) / TOG</option>
+  <option value='CG'>Computer Graphics</option>
+  <option value='Robotics'>Robotics</option>
+  <option value='CV'>Computer Vision</option>
+  <option value='XR'>XR &amp; HCI</option>
 </select>
 </div>
 
@@ -93,8 +102,8 @@ dynamicallyLoadScript('publications-eng.js');
 dynamicallyLoadScript('publications-kor.js');
 
 function onSelect() {
-	var conf_select = document.getElementById("conf_select");
-	var conf = conf_select.options[conf_select.selectedIndex].value;
+	var field_select = document.getElementById("field_select");
+	var field = field_select.options[field_select.selectedIndex].value;
 
 	var type_select = document.getElementById("type_select");
 	var type = type_select.options[type_select.selectedIndex].value;
@@ -108,19 +117,16 @@ function onSelect() {
 		var publications = publications_kor;
 
 	var contents_code = '';
+	var last_year = null;
 	for(var i = 0; i < publications.length; i++) 
 	{
 		var pub = publications[i];
 		var show = false;
 
-		if(conf=='siggraph'
-			&& (pub.conference_journal=='SIGGRAPH' || pub.conference_journal=='SIGGRAPH Asia'
-				|| pub.conference_journal=='TOG'))
-			show = true;
-		else if(conf=='all')
+		if(field=='all')
 			show = true;
 		else
-			show = false;
+			show = ('fields' in pub) && pub.fields.includes(field);
 
 		if(show)
 		{
@@ -142,6 +148,13 @@ function onSelect() {
 
 		if(show)
 		{
+			// year heading
+			if(pub.year != last_year)
+			{
+				contents_code += '<div class="12u 12u$(small) pub-year"><h3>{0}</h3></div>'.format(pub.year);
+				last_year = pub.year;
+			}
+
 			contents_code += '<div class="12u 12u$(small) pub-item">';
 
 			// right (horizontal) & top (vertical) alignment
@@ -207,9 +220,9 @@ function onSelect() {
 
 // set default value and trigger onchange event when window is loaded
 window.onload = function () {
-	var conf_select = document.getElementById("conf_select");
-	conf_select.value = 'all';
-	conf_select.onchange();
+	var field_select = document.getElementById("field_select");
+	field_select.value = 'all';
+	field_select.onchange();
 
 	var type_select = document.getElementById("type_select");
 	type_select.value = 'all';
