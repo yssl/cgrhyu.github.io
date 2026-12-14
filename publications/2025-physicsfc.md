@@ -6,7 +6,7 @@ show_tile: false
 ---
 
 <div class="venue">
-	ACM TOG / SIGGRAPH 2025
+	SIGGRAPH 2025 / ACM TOG
 </div>
 
 <div class="authors"> 
