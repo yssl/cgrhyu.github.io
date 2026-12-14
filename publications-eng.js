@@ -296,7 +296,12 @@ var publications_eng = [
 		'conference_journal_full': 'IEEE Access, Volume 6, 77931-77939, December 2018',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/c37VEexDZaY?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://ieeexplore.ieee.org/document/8555550" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8555550" rel="noopener noreferrer" target="_blank">[paper]</a> <a href="https://youtu.be/c37VEexDZaY" rel="noopener noreferrer" target="_blank">[video]</a>',
+		'links':
+			[
+				{'Publisher': 'https://ieeexplore.ieee.org/document/8555550'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/c37VEexDZaY'},
+			],
 	},
 	{
 		'title': 'Performance-Based Biped Control using a Consumer Depth Camera',
