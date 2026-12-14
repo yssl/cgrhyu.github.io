@@ -121,7 +121,7 @@ banner_style: style1
 	<div class="4u 12u$(small)">
     	<p>
         <span class="image left"><img src="assets/people/jinhwan-huhr/jinhwan-huhr.jpg" style="max-width: 200px; height: auto; " alt="" /></span>
-        <b>Huhr Jinhwan</b>
+        <b>Jinhwan Huhr</b>
         <font size="3">허진환</font><br/>
     </p>
     </div>	
