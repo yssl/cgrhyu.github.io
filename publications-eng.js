@@ -277,7 +277,14 @@ var publications_eng = [
 		'video_iframe': '<iframe width="1280" height="749" src="https://www.youtube.com/embed/fGwMrRoC5bw?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'project_page': 'http://calab.hanyang.ac.kr/papers/flexLoco.html',
 		'type': 'paper',
-        'additional': '<a href="https://dl.acm.org/doi/abs/10.1145/3386569.3392432" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="http://calab.hanyang.ac.kr/papers/paper_flexLoco.pdf" rel="noopener noreferrer" target="_blank">[preprint]</a> <a href="https://youtu.be/fGwMrRoC5bw" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://github.com/taesoobear/IPCDNNwalk" rel="noopener noreferrer" target="_blank">[code]</a>',
+		'links':
+			[
+				{'Publisher': 'https://dl.acm.org/doi/abs/10.1145/3386569.3392432'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/fGwMrRoC5bw'},
+				{'Preprint': 'http://calab.hanyang.ac.kr/papers/paper_flexLoco.pdf'},
+				{'Code': 'https://github.com/taesoobear/IPCDNNwalk'},
+			],
 	},
 	{
 		'title': 'Control of an Iguana Character Using Soft-Body Simulation',

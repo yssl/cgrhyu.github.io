@@ -185,6 +185,7 @@ function onSelect() {
   					else if (key === 'Slides (PDF)') icon_class = 'fa fa-file-pdf-o';
   					else if (key === 'Slides (PPTX)') icon_class = 'fa fa-file-powerpoint-o';
   					else if (key === 'Code') icon_class = 'fa fa-github';
+  					else if (key === 'Preprint') icon_class = 'fa fa-file-text-o';
   					else icon_class = 'fa fa-link'; // 기본 아이콘
   
 					// 🔸 url이 비어있으면 클릭 불가 (disabled 스타일 적용)
