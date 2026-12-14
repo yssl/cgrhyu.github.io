@@ -24,14 +24,14 @@ banner_style: style2
 <section id="one">
 <div class="inner">
 
-<div class="row">
-<b><a href="7-talks.html">Talks</a></b>
+<!-- <div class="row">
+<!-- <b><a href="7-talks.html">Talks</a></b> -->
 <!--<b><a href="6-showcase-pblprojs.html">Showcase - PBL Projects</a></b>-->
-</div>
+<!-- </div> -->
 
-<div class="row">
+<!-- <div class="row">
 <p/>
-</div>
+</div> -->
 
 
 <div class="row">

@@ -53,6 +53,30 @@ Recent progress of simulation / control techniques allows us to further understa
 ## [Publications](../2-publications.html)
 ## [Courses](../3-courses.html)
 
+## Talks
+<style>
+  .talk-item { padding: 0.8em 0; border-top: 1px solid #eeeeee; }
+  .talk-item:first-child { padding-top: 0; border-top: none; }
+  .talk-item:last-child { border-bottom: 1px solid #eeeeee; }
+  #talk-list { margin-bottom: 2em; }
+</style>
+<div id="talk-list"></div>
+<script src="../talks.js"></script>
+<script>
+(function () {
+  var html = '';
+  for (var i = 0; i < talks.length; i++) {
+    var t = talks[i];
+    html += '<div class="talk-item">';
+    html += '<b>' + t.title + '</b><br/>';
+    html += t.conference_journal_full + '<br/>';
+    if (t.additional) html += t.additional + '<br/>';
+    html += '</div>';
+  }
+  document.getElementById('talk-list').innerHTML = html;
+})();
+</script>
+
 
 <!--
 ## Engineering Interests
