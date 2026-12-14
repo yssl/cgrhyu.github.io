@@ -302,7 +302,12 @@ var publications_eng = [
 		'conference_journal_full': 'Computer Graphics Forum, Volume 36, Issue 2, 387-395, May 2017 (Presented at Eurographics 2017)',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/WVDPXdlnhBM?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13134" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://arxiv.org/abs/2401.15523" rel="noopener noreferrer" target="_blank">[arXiv]</a> <a href="https://youtu.be/WVDPXdlnhBM" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2017-perf-based/perf-biped-v2-public.pdf" rel="noopener noreferrer" target="_blank">[slides-pdf]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2017-perf-based/perf-biped-v2-public.pptx" rel="noopener noreferrer" target="_blank">[slides-pptx]</a>',
+		'links':
+			[
+				{'Publisher': 'https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13134'},
+				{'arXiv': 'https://arxiv.org/abs/2401.15523'},
+				{'Video': 'https://youtu.be/WVDPXdlnhBM'},
+			],
 	},
 	{
 		'title': 'Push-Recovery Stability of Biped Locomotion',
