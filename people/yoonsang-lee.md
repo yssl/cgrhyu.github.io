@@ -58,9 +58,9 @@ Recent progress of simulation / control techniques allows us to further understa
   .talk-item { padding: 0.8em 0; border-top: 1px solid #eeeeee; }
   .talk-item:first-child { padding-top: 0; border-top: none; }
   .talk-item:last-child { border-bottom: 1px solid #eeeeee; }
-  #talk-list { margin-bottom: 2em; }
+  #talk-list { margin-bottom: 3em; }
 </style>
-<div id="talk-list"></div>
+<div id="pub-list-contents"><div id="talk-list"></div></div>
 <script src="../talks.js"></script>
 <script>
 (function () {
@@ -70,7 +70,17 @@ Recent progress of simulation / control techniques allows us to further understa
     html += '<div class="talk-item">';
     html += '<b>' + t.title + '</b><br/>';
     html += t.conference_journal_full + '<br/>';
-    if (t.additional) html += t.additional + '<br/>';
+    if (t.links && t.links.length > 0) {
+      html += '<div class="link-buttons">';
+      for (var j = 0; j < t.links.length; j++) {
+        var key = Object.keys(t.links[j])[0];
+        var url = t.links[j][key];
+        var icon = key.indexOf('Slides') === 0 ? 'fa fa-file-pdf-o' : 'fa fa-file-text-o';
+        html += '<a href="' + url + '" rel="noopener noreferrer" target="_blank" class="button icon">'
+              + '<span class="' + icon + '"></span><span>' + key + '</span></a>';
+      }
+      html += '</div>';
+    }
     html += '</div>';
   }
   document.getElementById('talk-list').innerHTML = html;
