@@ -21,6 +21,7 @@ banner_style: style3
 
 <h3>2025 Fall</h3>
 <ul>
+<li><a href="courses/2025-fall-ces.html">GAF8041 Computer Engineering Seminar 2</a></li>
 <li><a href="courses/2025-fall-senior.html">Senior Projects</a></li>
 </ul>
 
