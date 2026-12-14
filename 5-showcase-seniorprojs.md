@@ -1,14 +1,18 @@
 ---
 layout: landing
-title: Showcase - Senior Projects
+title: Showcase
 image: assets/home/showcase.jpg
 nav-menu: true
+nav-parent: Showcase
+nav-label: Senior Projects
 show_tile: false
 banner_style: style4
 ---
 
 <section id="one">
 <div class="inner">
+
+{% include showcase-tabs.html active="seniorprojs" %}
 
 <div class="row">
 

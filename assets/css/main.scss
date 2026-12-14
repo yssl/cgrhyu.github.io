@@ -622,3 +622,27 @@
     font-size: 1.1em;
     top: 0.05em; 
 }
+/* 메뉴: 하위 항목이 있는 그룹 (예: Showcase > Papers, Senior Projects) */
+#menu .links > li.menu-group > span {
+    display: block;
+    border-top: solid 1px rgba(0, 0, 0, 0.15);
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    line-height: 4em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    cursor: default;
+}
+#menu .links > li.menu-sub > a:not(.button) {
+    border-top: 0;
+    font-size: 0.75em;
+    line-height: 2.8em;
+}
+#menu .links > li.menu-sub:last-child > a:not(.button) {
+    padding-bottom: 0.6em;
+}
+
+/* 페이지 상단 탭 */
+.page-tabs { margin-bottom: 2em; }
+.page-tabs .button { margin-right: 0.5em; }

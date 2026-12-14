@@ -3,20 +3,15 @@ layout: landing
 title: Showcase
 image: assets/home/showcase.jpg
 nav-menu: true
+nav-label: Papers
 banner_style: style4
 ---
 
 <section id="one">
 <div class="inner">
 
-<div class="row">
-<b><a href="5-showcase-seniorprojs.html">Showcase - Senior Projects</a></b>
+{% include showcase-tabs.html active="papers" %}
 <!--<b><a href="6-showcase-pblprojs.html">Showcase - PBL Projects</a></b>-->
-</div>
-
-<div class="row">
-<p/>
-</div>
 
 <div class="row">
 
