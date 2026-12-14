@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Seinor Projects - 2019 Fall
+title: Senior Projects - 2019 Fall
 nav-menu: false
 show_tile: false
 ---
@@ -75,7 +75,7 @@ window.onload = function () {
 
 </div>
 
-<!--#### Team3 - Seinor Projects 2019 Fall-->
+<!--#### Team3 - Senior Projects 2019 Fall-->
 <!--Topic: Unreal Engine 4 환경에서 Phase Functioned Neural Network 기술을 이용한 게임 제작  -->
 <!--Members: 이상옥 구교민 유지원-->
 

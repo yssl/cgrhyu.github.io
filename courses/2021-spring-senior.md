@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Seinor Projects - 2021 Spring
+title: Senior Projects - 2021 Spring
 nav-menu: false
 show_tile: false
 ---

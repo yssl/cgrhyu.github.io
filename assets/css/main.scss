@@ -383,7 +383,8 @@
     margin-top: 0 !important;
     padding: 0 !important;
     border: none !important;
-	margin-bottom:30px !important;
+	  margin-bottom:30px !important;
+  	width: auto !important; /* 추가: 전체 폭 사용 → 짧은 제목도 가운데 정렬 */
 }
 
 /* 1. 제목 아래 밑줄 제거 (h1::after 타겟) */
@@ -443,6 +444,16 @@
     margin-right: 30px; /* 저자 이름 간의 간격 */
 }
 
+/* 저자 이름 중간에서 줄바꿈되지 않도록 */
+.publication-page-style .authors a,
+.publication-page-style .authors span {
+    white-space: nowrap;
+}
+
+/* 마지막 저자 뒤 여백 제거 (가운데 정렬이 오른쪽으로 밀리지 않게) */
+.publication-page-style .authors > :last-child {
+    margin-right: 0;
+}
 
 /* ========================================= */
 /* 논문 상세 페이지 최종 캡슐형 버튼 스타일 (가로 정렬 & 명시적 높이 최종 버전) */
@@ -611,3 +622,27 @@
     font-size: 1.1em;
     top: 0.05em; 
 }
+/* 메뉴: 하위 항목이 있는 그룹 (예: Showcase > Papers, Senior Projects) */
+#menu .links > li.menu-group > span {
+    display: block;
+    border-top: solid 1px rgba(0, 0, 0, 0.15);
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    line-height: 4em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    cursor: default;
+}
+#menu .links > li.menu-sub > a:not(.button) {
+    border-top: 0;
+    font-size: 0.75em;
+    line-height: 2.8em;
+}
+#menu .links > li.menu-sub:last-child > a:not(.button) {
+    padding-bottom: 0.6em;
+}
+
+/* 페이지 상단 탭 */
+.page-tabs { margin-bottom: 2em; }
+.page-tabs .button { margin-right: 0.5em; }

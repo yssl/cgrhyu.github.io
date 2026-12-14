@@ -1,6 +1,7 @@
 var publications_kor = [
     {
         'title': '다양한 고수준 사용자 입력을 위한 잠재변수 매칭 기반 물리 캐릭터 제어 프레임워크',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2026-kcgs-LatentMatching.png',
         'year': 2026,
         'authors': '이창호, 이윤상',
@@ -10,6 +11,7 @@ var publications_kor = [
     },
     {
         'title': '비디오 생성 모델 기반 레퍼런스 합성을 통한 4족 로봇의 스케이트보딩 동작 학습',
+        'fields': ['Robotics'],
         'representative_img':'assets/publications/domestic/2026-kcgs-QuadSkateboarding.png',
         'year': 2026,
         'authors': '변경언, 권태수, 이윤상',
@@ -19,6 +21,7 @@ var publications_kor = [
     },
     {
         'title': '생체 모방 나비 비행을 위한 변형 가능한 날개 모델링',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2026-kcgs-DeformableButterfly.png',
         'year': 2026,
         'authors': '이유민, 장이권, 이윤상',
@@ -28,6 +31,7 @@ var publications_kor = [
     },
     {
         'title': '삽 기반 조작 동작과 메타 정책을 통한 사족보행 로봇의 물체 수집 전략 학습',
+        'fields': ['Robotics'],
         'representative_img':'assets/publications/domestic/2025-kcgs-ScoopTossDump.png',
         'year': 2025,
         'authors': '백찬우, 이윤상',
@@ -37,6 +41,7 @@ var publications_kor = [
     },
     {
         'title': 'PhysicsFC: 물리 기반 축구 선수 컨트롤러를 위한 사용자 제어 스킬 학습',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2025-kcgs-physicsfc.jpg',
         'year': 2025,
         'authors': '김민수, 정은호, 이윤상',
@@ -46,6 +51,7 @@ var publications_kor = [
     },
     {
         'title': '양방향 유체 상호작용을 통한 캐릭터 동작 정책의 유체 환경 적용',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2025-kcgs-TwoWayInteraction.png',
         'year': 2025,
         'authors': '남하욱, 이윤상',
@@ -55,6 +61,7 @@ var publications_kor = [
     },
     {
         'title': 'IB-LBM 시뮬레이션을 이용한 물고기 동작 정책 학습',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-FishRL.png',
         'year': 2024,
         'authors': '최완욱, 이윤상',
@@ -64,6 +71,7 @@ var publications_kor = [
     },
     {
         'title': '강화학습을 이용한 나비의 비행 동작 생성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-ButterflyRL.png',
         'year': 2024,
         'authors': '정은호, 장이권, 이윤상',
@@ -72,6 +80,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '물리기반 캐릭터의 축구 드리블 스킬 학습',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-dribble.png',
         'year': 2024,
         'authors': '김민수, 이윤상',
@@ -80,6 +89,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '시뮬레이션 되는 휴머노이드 컨트롤을 위한 잠재변수 매칭',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-latent-matching.png',
         'year': 2024,
         'authors': '김민수, 이윤상',
@@ -87,6 +97,7 @@ var publications_kor = [
         'additional': '<a href="https://gitcgr.hanyang.ac.kr/publications/domestic/2024-kcgs-latent-matching.pdf" rel="noopener noreferrer" target="_blank">[article]</a>',
     },
     {   'title': '인체 근골격 모델의 현실적인 보행 동작 생성을 위한 평균 상태 손실 함수를 이용하는 모델 기반 강화학습',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-AverageStateMusculoSkeletalLocomotion.png',
         'year': 2024,
         'authors': '김민관, 이윤상',
@@ -95,6 +106,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '전신 모션 데이터를 이용한 실시간 얼굴 애니메이션 생성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-facial-animation.png',
         'year': 2024,
         'authors': '장보경, 이윤상',
@@ -103,6 +115,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '멀티 터치 장치를 통한 캐릭터의 이동 동작 제어',
+        'fields': ['XR', 'CG'],
         'representative_img':'assets/publications/domestic/2024-kcgs-MultiTouch.png',
         'year': 2024,
         'authors': '박근태, 이지원, 이윤상',
@@ -111,6 +124,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '물건을 던져서 싣는 사족보행 로봇 제어',
+        'fields': ['Robotics'],
         'representative_img':'assets/publications/domestic/2023-ksc-toss-and-load.png',
         'year': 2023,
         'authors': '강민지, 이윤상',
@@ -119,6 +133,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '사용자 멀티 터치 입력을 통한 캐릭터 이동 모션 생성',
+        'fields': ['XR', 'CG'],
         'representative_img':'assets/publications/domestic/2023-kcgs-MultiTouch.png',
         'year': 2023,
         'authors': '박근태, 이지원, 이윤상',
@@ -127,6 +142,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '핵심 관절 궤적을 이용한 캐릭터 애니메이션 편집 및 합성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2023-kcgs-animBasedOnKeyjointTrajectory.png',
         'year': 2023,
         'authors': '이지원, 이윤상',
@@ -135,6 +151,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '참조 동작을 사용하지 않는 근골격계 캐릭터의 보행 모션 학습',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2022-kcgs-NoRefMusculoSkeletalLocomotion.png',
         'year': 2022,
         'authors': '김민관, 이윤상',
@@ -143,6 +160,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '데이터 기반 심층강화학습을 통한 모션 생성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2022-kcgs-DataDrivenDRL.png',
         'year': 2022,
         'authors': '박근태, 이윤상',
@@ -151,6 +169,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '심층 강화 학습과 모션 매칭을 이용한 캐릭터 애니메이션 생성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2022-kcgs-drlMotionMatching.png',
         'year': 2022,
         'authors': '이정민, 권태수, 이윤상',
@@ -159,6 +178,7 @@ var publications_kor = [
         'type': 'extended_abstract',
     },
     {   'title': '모션 매칭을 활용한 상호작용적 캐릭터 경로 추적',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2022-kcgs-interactivePathFollowing.png',
         'year': 2022,
         'authors': '이정민, 권태수, 이윤상',
@@ -168,6 +188,7 @@ var publications_kor = [
     },
     {
         'title':'상태 표현 방식에 따른 심층 강화 학습 기반 캐릭터 제어기의 학습 성능 비교',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2021-kcgsjournal-state-representation.png',
         'year':2021,
         'authors': '손채준, 권태수, 이윤상',
@@ -177,6 +198,7 @@ var publications_kor = [
     },
     {
         'title':'상태 표현 방식에 따른 심층 강화 학습 기반 캐릭터 제어기의 학습 성능 비교',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2021-kcgsjournal-state-representation.png',
         'year':2021,
         'authors': '손채준, 이윤상',
@@ -186,6 +208,7 @@ var publications_kor = [
     },
     {
         'title':'2D 이동 경로 지정을 통한 모션 매칭 기반 캐릭터 모션 생성',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2021-kcgsjournal-2dtraj.png',
         'year':2021,
         'authors': '이정민, 이윤상',
@@ -204,6 +227,7 @@ var publications_kor = [
 	},
     {
         'title':'심층 강화 학습을 이용한 Luxo 캐릭터의 제어',
+        'fields': ['CG'],
         'representative_img':'assets/publications/domestic/2020-journalkcgs-luxo.png',
         'year':2020,
         'authors': '이정민, 이윤상',
@@ -213,6 +237,7 @@ var publications_kor = [
     },
 	{
 		'title': '무게중심을 활용한 모션 생성 기술',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/domestic/2020-kcgsjournal-motion-com.png',
 		'year': 2020,
 		'authors': '박근태, 손채준, 이윤상',
@@ -222,6 +247,7 @@ var publications_kor = [
 	},
 	{
 		'title': '심층강화학습을 이용한 유한 상태 기반 보행 제어기의 학습',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/domestic/2019-kcgs-learning-fsm.png',
 		'year': 2019,
 		'authors': '강규철, 권태수, 이윤상',
@@ -231,6 +257,7 @@ var publications_kor = [
 	},
 	{
 		'title': '데이터 기반 보행 제어를 위한 다리 간 충돌 회피 기법',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/domestic/2017-kcgsjournal-inter-leg.png',
 		'year': 2017,
 		'authors': '이윤상',

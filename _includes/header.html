@@ -19,8 +19,17 @@
 	    	{% endif %}
 		{% endfor %}
 		{% for page in site.html_pages %}
-		    {% if page.layout != "home" and page.nav-menu == true %}
-		        <li><a href="{{ page.url | absolute_url }}">{{ page.title }}</a></li>
+		    {% if page.layout != "home" and page.nav-menu == true and page.nav-parent == nil %}
+		        {% assign children = site.html_pages | where: "nav-parent", page.title %}
+		        {% if children.size > 0 %}
+		            <li class="menu-group"><span>{{ page.title }}</span></li>
+		            <li class="menu-sub"><a href="{{ page.url | absolute_url }}">{{ page.nav-label }}</a></li>
+		            {% for child in children %}
+		                <li class="menu-sub"><a href="{{ child.url | absolute_url }}">{{ child.nav-label }}</a></li>
+		            {% endfor %}
+		        {% else %}
+		            <li><a href="{{ page.url | absolute_url }}">{{ page.title }}</a></li>
+		        {% endif %}
 		    {% endif %}
 		{% endfor %}
 	</ul>

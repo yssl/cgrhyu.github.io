@@ -9,9 +9,20 @@ banner_style: style3
 <section id="one">
 <div class="inner">
 
+<h3>2026 Fall</h3>
+<ul>
+<li><a href="courses/2026-fall-senior.html">Senior Projects</a></li>
+</ul>
+
 <h3>2026 Spring</h3>
 <ul>
 <li><a href="courses/2026-spring-cg.html">CSE4020 Computer Graphics <i>(with Modern OpenGL)</i></a></li>
+</ul>
+
+<h3>2025 Fall</h3>
+<ul>
+<li><a href="courses/2025-fall-ces.html">GAF8041 Computer Engineering Seminar 2</a></li>
+<li><a href="courses/2025-fall-senior.html">Senior Projects</a></li>
 </ul>
 
 <h3>2025 Spring</h3>

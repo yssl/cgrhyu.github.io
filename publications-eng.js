@@ -1,6 +1,7 @@
 var publications_eng = [
 	{
 		'title': 'TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress',
+		'fields': ['Robotics'],
 		'authors': 'Kyungeon Byeon, Jinhwan Huhr, Yoonsang Lee',
 		'conference_journal': 'arXiv',
 		'year': 2026,
@@ -11,12 +12,14 @@ var publications_eng = [
 		'type': 'paper',
 		'links':
 			[
+				{'Publisher': ''},
 				{'arXiv': ''},
 				{'Video': 'https://youtu.be/kCRKZRsoPCA'},
 			],
 	},
 	{
 		'title': 'CMDer: Controllable Mode Decomposition-Based Single Motion Synthesis with Diffusion',
+		'fields': ['CV', 'CG'],
 		'authors': 'Junliang Chen,Sihang Chen, Xiaojuan Gu, Yoonsang Lee, Kevin Romond, Fang-Lue Zhang',
 		'conference_journal': 'ECCV',
 		'year': 2026,
@@ -34,6 +37,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Learning Surfing-like Balance without Water Simulation',
+		'fields': ['CG'],
         'authors': 'Hauk Nam*, Changho Lee*, Yoonsang Lee &nbsp;<small>(*co-first authors)</small>',
 		'conference_journal': 'SIGGRAPH',
 		'year': 2026,
@@ -51,6 +55,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation',
+		'fields': ['CG'],
 		'authors': 'Jiwon Yi, Yoonsang Lee',
 		'conference_journal': 'TVCG',
 		'year': 2026,
@@ -68,6 +73,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'FreeMusco: Motion-Free Learning of Latent Control for Morphology-Adaptive Locomotion in Musculoskeletal Characters',
+		'fields': ['CG'],
 		'authors': 'Minkwan Kim, Yoonsang Lee',
 		'conference_journal': 'SIGGRAPH Asia',
 		'year': 2025,
@@ -85,6 +91,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'B2F: End-to-End Body-to-Face Motion Generation with Style Reference',
+		'fields': ['CG'],
 		'authors': 'Bokyung Jang, Eunho Jung, Yoonsang Lee',
 		'conference_journal': 'PG',
 		'year': 2025,
@@ -102,6 +109,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'TouchWalker: Real-Time Avatar Locomotion from Touchscreen Finger Walking',
+		'fields': ['XR', 'CG'],
 		'authors': 'Geuntae Park, Jiwon Yi, Taehyun Rhee, Kwanguk Kim, Yoonsang Lee',
 		'conference_journal': 'ISMAR',
 		'year': 2025,
@@ -119,10 +127,11 @@ var publications_eng = [
 	},
 	{
 		'title': 'PhysicsFC: Learning User-Controlled Skills for a Physics-Based Football Player Controller',
+		'fields': ['CG'],
 		'authors': 'Minsu Kim, Eunho Jung, Yoonsang Lee',
 		'conference_journal': 'SIGGRAPH',
 		'year': 2025,
-		'conference_journal_full': 'ACM Transactions on Graphics, Volume 44, Issue 4,  Article No. 130, July 2025 (Presented at SIGGRAPH 2025)',
+		'conference_journal_full': 'ACM Transactions on Graphics, Volume 44, Issue 4,  Article No. 130, July 2025 (Proc. SIGGRAPH 2025)',
 		'representative_img': 'assets/publications/2025-physicsfc/thumb-physicsfc.jpg',
 		'video_iframe': '<iframe width="896" height="504" src="https://www.youtube.com/embed/dSfW8EvV5CA?rel=0" title="PhysicsFC: Learning User-Controlled Skills for a Physics-Based Football Player Controller" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>',
 		'project_page': 'publications/2025-physicsfc.html',
@@ -135,7 +144,24 @@ var publications_eng = [
 			],
 	},
 	{
+		'title': 'Scoop-and-Toss: Dynamic Object Collection for Quadrupedal Systems',
+		'fields': ['Robotics'],
+		'authors': 'Minji Kang, Chanwoo Baek, Yoonsang Lee',
+		'conference_journal': 'arXiv',
+		'year': 2025,
+		'conference_journal_full': 'arXiv preprint, June 2025',
+		'representative_img': 'assets/publications/2025-scoop-and-toss/thumb-scoop-and-toss.png',
+		'type': 'paper',
+		'links':
+			[
+				{'Publisher': ''},
+				{'arXiv': 'https://arxiv.org/abs/2506.09406'},
+				{'Video': ''},
+			],
+	},
+	{
 		'title': 'Utilizing Motion Matching with Deep Reinforcement Learning for Target Location Tasks',
+		'fields': ['CG'],
 		'authors': 'Jeongmin Lee, Taesoo Kwon, Hyunju Shin*, Yoonsang Lee* &nbsp;<small>(*co-corresponding authors)</small>',
 		'conference_journal': 'Eurographics',
 		'year': 2024,
@@ -153,6 +179,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Adaptive Tracking of a Single-Rigid-Body Character in Various Environments',
+		'fields': ['CG'],
 		'authors': 'Taesoo Kwon, Taehong Gu, Jaewon Ahn, Yoonsang Lee',
 		'conference_journal': 'SIGGRAPH Asia',
 		'year': 2023,
@@ -173,6 +200,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Learning Human-like Locomotion Based on Biological Actuation and Rewards',
+		'fields': ['CG'],
 		'authors': 'Minkwan Kim, Yoonsang Lee',
 		'conference_journal': 'SIGGRAPH',
 		'year': 2023,
@@ -190,6 +218,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Interactive Character Path-Following Using Long-Horizon Motion Matching With Revised Future Queries',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2023-path-following/representative.png',
 		'year': 2023,
 		'authors': 'Jeongmin Lee, Taesoo Kwon, Yoonsang Lee',
@@ -206,6 +235,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Understanding the Stability of Deep Control Policies for Biped Locomotion ',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2022-stability-drl/teaser_small.jpg',
 		'year': 2022,
 		'authors': 'Hwangpil Park, Ri Yu, Yoonsang Lee, Kyungho Lee, Jehee Lee',
@@ -221,6 +251,7 @@ var publications_eng = [
 	},
 	{
 		'title': 'Finite State Machine-Based Motion-Free Learning of Biped Walking',
+		'fields': ['CG', 'Robotics'],
 		'representative_img': 'assets/publications/2021-fsm-learning/fsm-learning.jpg',
 		'year': 2021,
 		'authors': 'Gyoo-Chul Kang, Yoonsang Lee',
@@ -237,18 +268,27 @@ var publications_eng = [
 	},
 	{
 		'title': 'Fast and Flexible Multilegged Locomotion Using Learned Centroidal Dynamics',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2020-fast-flexible/2020-fast-flexible.jpg',
 		'conference_journal': 'SIGGRAPH',
 		'year': 2020,
 		'authors': 'Taesoo Kwon, Yoonsang Lee, Michiel van de Panne',
-		'conference_journal_full': 'ACM Transactions on Graphics, Volume 39, Issue 4, Article No.: 46, July 2020 (Presented at SIGGRAPH 2020)',
+		'conference_journal_full': 'ACM Transactions on Graphics, Volume 39, Issue 4, Article No.: 46, July 2020 (Proc. SIGGRAPH 2020)',
 		'video_iframe': '<iframe width="1280" height="749" src="https://www.youtube.com/embed/fGwMrRoC5bw?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'project_page': 'http://calab.hanyang.ac.kr/papers/flexLoco.html',
 		'type': 'paper',
-        'additional': '<a href="https://dl.acm.org/doi/abs/10.1145/3386569.3392432" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="http://calab.hanyang.ac.kr/papers/paper_flexLoco.pdf" rel="noopener noreferrer" target="_blank">[preprint]</a> <a href="https://youtu.be/fGwMrRoC5bw" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://github.com/taesoobear/IPCDNNwalk" rel="noopener noreferrer" target="_blank">[code]</a>',
+		'links':
+			[
+				{'Publisher': 'https://dl.acm.org/doi/abs/10.1145/3386569.3392432'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/fGwMrRoC5bw'},
+				{'Preprint': 'http://calab.hanyang.ac.kr/papers/paper_flexLoco.pdf'},
+				{'Code': 'https://github.com/taesoobear/IPCDNNwalk'},
+			],
 	},
 	{
 		'title': 'Control of an Iguana Character Using Soft-Body Simulation',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2018-iguana-ctrl/2018-iguana-ctrl.jpg',
 		'project_page': 'publications/2018-iguana-ctrl.html',
 		'year': 2018,
@@ -256,54 +296,83 @@ var publications_eng = [
 		'conference_journal_full': 'IEEE Access, Volume 6, 77931-77939, December 2018',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/c37VEexDZaY?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://ieeexplore.ieee.org/document/8555550" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8555550" rel="noopener noreferrer" target="_blank">[paper]</a> <a href="https://youtu.be/c37VEexDZaY" rel="noopener noreferrer" target="_blank">[video]</a>',
+		'links':
+			[
+				{'Publisher': 'https://ieeexplore.ieee.org/document/8555550'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/c37VEexDZaY'},
+			],
 	},
 	{
 		'title': 'Performance-Based Biped Control using a Consumer Depth Camera',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2017-perf-based/2017-perf-based.png',
 		'project_page': 'publications/2017-perf-based.html',
 		'conference_journal': 'Eurographics',
 		'year': 2017,
 		'authors': 'Yoonsang Lee, Taesoo Kwon',
-		'conference_journal_full': 'Computer Graphics Forum, Volume 36, Issue 2, 387-395, May 2017 (Presented at Eurographics 2017)',
+		'conference_journal_full': 'Computer Graphics Forum, Volume 36, Issue 2, 387-395, May 2017 (Proc. Eurographics 2017)',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/WVDPXdlnhBM?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13134" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://arxiv.org/abs/2401.15523" rel="noopener noreferrer" target="_blank">[arXiv]</a> <a href="https://youtu.be/WVDPXdlnhBM" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2017-perf-based/perf-biped-v2-public.pdf" rel="noopener noreferrer" target="_blank">[slides-pdf]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2017-perf-based/perf-biped-v2-public.pptx" rel="noopener noreferrer" target="_blank">[slides-pptx]</a>',
+		'links':
+			[
+				{'Publisher': 'https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13134'},
+				{'arXiv': 'https://arxiv.org/abs/2401.15523'},
+				{'Video': 'https://youtu.be/WVDPXdlnhBM'},
+			],
 	},
 	{
 		'title': 'Push-Recovery Stability of Biped Locomotion',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2015-push-recovery/2015-push-recovery.png',
 		'project_page': 'publications/2015-push-recovery.html',
 		'conference_journal': 'SIGGRAPH Asia',
 		'year': 2015,
 		'authors': 'Yoonsang Lee, Kyungho Lee, Soon-Sun Kwon, Jiwon Jeong, Carol O\'Sullivan, Moon Seok Park, Jehee Lee',
-		'conference_journal_full': 'ACM Transactions on Graphics, Volume 34, Issue 6, Article No.: 180, November 2015 (Presented at SIGGRAPH Asia 2015)',
+		'conference_journal_full': 'ACM Transactions on Graphics, Volume 34, Issue 6, Article No.: 180, November 2015 (Proc. SIGGRAPH Asia 2015)',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/KrTDh5Zhlac?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://dl.acm.org/doi/10.1145/2816795.2818124" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2015-push-recovery/push-recovery.pdf" rel="noopener noreferrer" target="_blank">[preprint]</a> <a href="https://youtu.be/KrTDh5Zhlac" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2015-push-recovery/push-recovery-slides.pdf" rel="noopener noreferrer" target="_blank">[slides-pdf]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2015-push-recovery/push-recovery-slides.pptx" rel="noopener noreferrer" target="_blank">[slides-pptx]</a>',
+		'links':
+			[
+				{'Publisher': 'https://dl.acm.org/doi/10.1145/2816795.2818124'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/KrTDh5Zhlac'},
+			],
 	},
 	{
 		'title': 'Locomotion Control for Many-Muscle Humanoids',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2014-many-muscle/2014-many-muscle.png',
 		'project_page': 'publications/2014-many-muscle.html',
 		'conference_journal': 'SIGGRAPH Asia',
 		'year': 2014,
 		'authors': 'Yoonsang Lee, Moon Seok Park, Taesoo Kwon, Jehee Lee',
-		'conference_journal_full': 'ACM Transactions on Graphics, Volume 33, Issue 6, Article No.: 218, November 2014 (Presented at SIGGRAPH Asia 2014)',
+		'conference_journal_full': 'ACM Transactions on Graphics, Volume 33, Issue 6, Article No.: 218, November 2014 (Proc. SIGGRAPH Asia 2014)',
 		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/O0zxRbZ_kNM?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://dl.acm.org/doi/10.1145/2661229.2661233" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2014-many-muscle/many-muscle.pdf" rel="noopener noreferrer" target="_blank">[preprint]</a> <a href="https://youtu.be/O0zxRbZ_kNM" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2014-many-muscle/many-muscle-slides.pdf" rel="noopener noreferrer" target="_blank">[slides-pdf]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2014-many-muscle/many-muscle-slides.pptx" rel="noopener noreferrer" target="_blank">[slides-pptx]</a>',
+		'links':
+			[
+				{'Publisher': 'https://dl.acm.org/doi/10.1145/2661229.2661233'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/O0zxRbZ_kNM'},
+			],
 	},
 	{
 		'title': 'Data-Driven Biped Control',
+		'fields': ['CG'],
 		'representative_img': 'assets/publications/2010-data-driven/2010-data-driven.jpg',
 		'project_page': 'publications/2010-data-driven.html',
 		'conference_journal': 'SIGGRAPH',
 		'year': 2010,
 		'authors': 'Yoonsang Lee, Sungeun Kim, Jehee Lee',
-		'conference_journal_full': 'ACM Transactions on Graphics, Volume 29, Issue 4, Article No.: 129, July 2010 (Presented at SIGGRAPH 2010)',
+		'conference_journal_full': 'ACM Transactions on Graphics, Volume 29, Issue 4, Article No.: 129, July 2010 (Proc. SIGGRAPH 2010)',
 		'video_iframe': '<iframe width="1017" height="765" src="https://www.youtube.com/embed/hpeqxc_1vwo?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>',
 		'type': 'paper',
-        'additional': '<a href="https://dl.acm.org/doi/10.1145/1778765.1781155" rel="noopener noreferrer" target="_blank">[publisher]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2010-data-driven/DataDrivenBipedControl_2010.pdf" rel="noopener noreferrer" target="_blank">[preprint]</a> <a href="https://youtu.be/hpeqxc_1vwo" rel="noopener noreferrer" target="_blank">[video]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2010-data-driven/ddbc-slides.pdf" rel="noopener noreferrer" target="_blank">[slides-pdf]</a> <a href="https://gitcgr.hanyang.ac.kr/publications/2010-data-driven/ddbc-slides-with-video.zip" rel="noopener noreferrer" target="_blank">[slides-pptx]</a>',
+		'links':
+			[
+				{'Publisher': 'https://dl.acm.org/doi/10.1145/1778765.1781155'},
+				{'arXiv': ''},
+				{'Video': 'https://youtu.be/hpeqxc_1vwo'},
+			],
 	},
 ]

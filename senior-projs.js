@@ -1,6 +1,58 @@
 var senior_projs = [
 
 	{
+		'title': 'Implementing "ContactGaussian-WM: Learning Physics-Grounded World Model from Videos"',
+		'authors': '김민준, 심현준',
+		'project_page': 'courses/2026-fall-senior.html',
+		'id': 'team1',
+		'year': 2026,
+		'season': 'fall',
+		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/3XVOJ0tiEvo?rel=0" title="Implementing &quot;ContactGaussian-WM: Learning Physics-Grounded World Model from Videos&quot;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>',
+		'type': 'senior',
+	},
+	{
+		'title': 'Combining reinforcement learning and motion matching for walking and crawling among dynamic obstacles',
+		'authors': '김해울, 윤채영',
+		'project_page': 'courses/2026-fall-senior.html',
+		'id': 'team2',
+		'year': 2026,
+		'season': 'fall',
+		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/zkaziudHK1A?rel=0" title="Combining reinforcement learning and motion matching for walking and crawling among dynamic obstacles" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>',
+		'type': 'senior',
+	},
+
+	{
+		'title': 'Learning hurdle jumping for a legged robot using reinforcement learning',
+		'authors': '이창호, 김지후',
+		'project_page': 'courses/2025-fall-senior.html',
+		'id': 'team1',
+		'year': 2025,
+		'season': 'fall',
+		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/I1SMKLmH0xg?rel=0" title="Learning hurdle jumping for a legged robot using reinforcement learning" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>',
+		'type': 'senior',
+	},
+	{
+		'title': 'Real-time Gaussian Splatting avatar driven by webcam-based human pose estimation',
+		'authors': '이예진, 정혜인, 김나은',
+		'project_page': 'courses/2025-fall-senior.html',
+		'id': 'team2',
+		'year': 2025,
+		'season': 'fall',
+		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/1IE-nbLEGA8?rel=0" title="Real-time Gaussian Splatting avatar driven by webcam-based human pose estimation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>',
+		'type': 'senior',
+	},
+	{
+		'title': 'LLM-based task planning for robots in a virtual environment',
+		'authors': '박현수, 김유찬',
+		'project_page': 'courses/2025-fall-senior.html',
+		'id': 'team3',
+		'year': 2025,
+		'season': 'fall',
+		'video_iframe': '<iframe width="1280" height="720" src="https://www.youtube.com/embed/ZHczaSnDwSk?rel=0" title="LLM-based task planning for robots in a virtual environment" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>',
+		'type': 'senior',
+	},
+
+	{
 		'title': 'Wave pool simulation using Nvidia Flex',
 		'authors': '남하욱',
 		'project_page': 'courses/2023-fall-senior.html',

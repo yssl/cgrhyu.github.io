@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Seinor Projects - 2022 Fall
+title: Senior Projects - 2022 Fall
 nav-menu: false
 show_tile: false
 ---

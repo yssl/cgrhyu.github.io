@@ -3,35 +3,42 @@ var talks = [
 		'title': 'From Physics-Based Control to Controllable, Adaptive, and Expressive Character Animation',
 		'year': 2026,
 		'conference_journal_full': 'Invited talk, Colloquium on Immersive Media Engineering, Sungkyunkwan University, September 2026',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2026-skku-physics-to-more.pdf" rel="noopener noreferrer" target="_blank">[slides]</a>',
+		'links':
+			[
+				{'Slides': 'https://gitcgr.hanyang.ac.kr/talks/2026-skku-physics-to-more.pdf'},
+			],
 		'type': 'talk',
 	},
 	{
 		'title': 'From Physics-Based Control to Controllable, Adaptive, and Expressive Character Animation',
 		'year': 2026,
 		'conference_journal_full': 'Invited talk, 2026 Asia Graphics Workshop on Intelligent Graphics, April 2026',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2026-AG-physics-to-more.pdf" rel="noopener noreferrer" target="_blank">[slides]</a>',
+		'links':
+			[
+				{'Slides': 'https://gitcgr.hanyang.ac.kr/talks/2026-AG-physics-to-more.pdf'},
+			],
 		'type': 'talk',
 	},
 	{
 		'title': 'Technology and Art: Where Different Creative Practices Meet',
 		'year': 2025,
 		'conference_journal_full': 'Invited talk, 20th Anniversary Symposium of the Research Institute of Art and Technology, Hanyang University, December 2025',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2025-tech-art.pdf" rel="noopener noreferrer" target="_blank">[slides (Korean)]</a>',
+		'links':
+			[
+				{'Slides (Korean)': 'https://gitcgr.hanyang.ac.kr/talks/2025-tech-art.pdf'},
+			],
 		'type': 'talk',
 	},
 	{
 		'title': 'Human Simulation Research: Toward Physically and Biomechanically Grounded Motion',
 		'year': 2025,
 		'conference_journal_full': 'Invited talk, ETRI, November 2025',
-		'additional': '',
 		'type': 'talk',
 	},
 	{
 		'title': 'Learning How to Move',
 		'year': 2024,
 		'conference_journal_full': 'Invited talk, Hanyang AI Convergence Research Forum, January 2024',
-		'additional': '',
 		'type': 'talk',
 	},
 	{
@@ -40,7 +47,10 @@ var talks = [
 		'year': 2022,
 		'authors': '이윤상',
 		'conference_journal_full': 'Tutorial, KCGS 2022 Summer School, July 2022',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2022-kcgs-summerschool-character_animation_basics-public.pdf" rel="noopener noreferrer" target="_blank">[slides]</a>',
+		'links':
+			[
+				{'Slides': 'https://gitcgr.hanyang.ac.kr/talks/2022-kcgs-summerschool-character_animation_basics-public.pdf'},
+			],
 		'type': 'talk',
 	},
 	//{
@@ -58,8 +68,11 @@ var talks = [
 		'year': 2019,
 		'authors': '이윤상',
 		'conference_journal_full': 'Invited talk, 2019 SNU Orthopaedic Update(II): Pediatric Orthopaedics, SNUBH, June 2019',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2019-orthopaedic-walking-basic-slides.pdf" rel="noopener noreferrer" target="_blank">[slides (Korean)]</a>'+
-					' <a href="https://gitcgr.hanyang.ac.kr/talks/2019-orthopaedic-walking-basic.pdf" rel="noopener noreferrer" target="_blank">[article (Korean)]</a>',
+		'links':
+			[
+				{'Slides (Korean)': 'https://gitcgr.hanyang.ac.kr/talks/2019-orthopaedic-walking-basic-slides.pdf'},
+				{'Article (Korean)': 'https://gitcgr.hanyang.ac.kr/talks/2019-orthopaedic-walking-basic.pdf'},
+			],
 		'type': 'talk',
 	},
 	//{
@@ -78,7 +91,10 @@ var talks = [
 		'year': 2016,
 		'authors': 'Yoonsang Lee',
 		'conference_journal_full': 'Invited talk, KCGS 2016, July 2016',
-		'additional': '<a href="https://gitcgr.hanyang.ac.kr/talks/2016-kcgs-make-it-walk.pdf" rel="noopener noreferrer" target="_blank">[slides]</a>',
+		'links':
+			[
+				{'Slides': 'https://gitcgr.hanyang.ac.kr/talks/2016-kcgs-make-it-walk.pdf'},
+			],
 		'type': 'talk',
 	},
 	//{
